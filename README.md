@@ -6,9 +6,19 @@ The local folder is `Projects/IPB/CAD`. The GitHub repository is [QnarikP/ipb-ca
 
 ## Layout
 
-Your solutions are under `2 - pthreads/exercises`. Course slides, setup guides, and lecture notes stay on this machine and are not in the repository. Professor source under each part’s `given/` directory is also left out. Compiled binaries are ignored.
+| Path | Contents |
+| --- | --- |
+| `exercises/0 - misc` | Cluster and editor setup |
+| `exercises/1 - introduction` | Introduction |
+| `exercises/2 - pthreads` | Pthreads class work, including your solutions under `exercises/` |
+| `exercises/3 - mpi` | MPI |
+| `projects/pw1-random-forest` | Practical work 1, Random Forest with Pthreads |
+
+Course slides, setup guides, and lecture notes stay on this machine and are not in the repository. Professor source under each part’s `given/` directory is also left out. Compiled binaries are ignored.
 
 ## Pthreads exercises
+
+These live in `exercises/2 - pthreads/exercises`.
 
 | Directory | Exercise |
 | --- | --- |

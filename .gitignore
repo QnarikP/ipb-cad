@@ -1,7 +1,7 @@
 # Course handouts and lecture notes stay local
 **/docs/
-1 - introduction/notes/
-3 - mpi/*.pdf
+exercises/1 - introduction/notes/
+exercises/3 - mpi/*.pdf
 practical-work-*.pdf
 
 # Compiled programs
@@ -14,11 +14,11 @@ practical-work-*.pdf
 *.dll
 
 # Extensionless binaries built next to the exercise sources
-2 - pthreads/exercises/**/solution
-2 - pthreads/exercises/**/solution_parallel
-2 - pthreads/exercises/**/solution_parallel_v2
-2 - pthreads/exercises/**/solution_time
-2 - pthreads/exercises/**/solution_cond_var
-2 - pthreads/exercises/**/solution_mutex
-2 - pthreads/exercises/**/collatz
-2 - pthreads/exercises/**/collatz_th
+exercises/**/solution
+exercises/**/solution_parallel
+exercises/**/solution_parallel_v2
+exercises/**/solution_time
+exercises/**/solution_cond_var
+exercises/**/solution_mutex
+exercises/**/collatz
+exercises/**/collatz_th
