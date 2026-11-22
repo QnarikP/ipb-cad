@@ -22,3 +22,10 @@ exercises/**/solution_cond_var
 exercises/**/solution_mutex
 exercises/**/collatz
 exercises/**/collatz_th
+
+# Professor source and archives stay local
+**/given/
+exercises/3 - mpi/*.zip
+
+# Build output from make
+build/
