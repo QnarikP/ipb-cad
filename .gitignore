@@ -29,3 +29,6 @@ exercises/3 - mpi/*.zip
 
 # Build output from make
 build/
+
+# Subprojects
+projects/
